@@ -1,4 +1,4 @@
-# Alicona-.al3d-Hole-Geometry-Characterisaton
+# Alicona Automated Hole Geometry Characterisaton
 This MATLAB script was written as part of a MEng Masters Project at the University of Birmingham. 
 Importing of .al3d data and some processing is handled by Alicona file format reader (al3D) which can be found at https://uk.mathworks.com/matlabcentral/fileexchange/37018-alicona-file-format-reader-al3d [Accessed 2026-05-01]
 
